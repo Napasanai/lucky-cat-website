@@ -118,10 +118,10 @@ export const menuData: MenuItem[] = [
   { id: 't9', name: 'GREEN CURRY', description: 'Green curry paste, coconut milk, bell pepper, pea & carrot and Thai basil leaves', price: 14.99, image: '/images/Thai/green_curry.webp', category: 'Thai', addOnGroups: foodAddOnGroups },
 
   // Drinks and Desserts
-  { id: 'd1', name: 'COKE', description: 'Soft Drink', price: 3.00, image: '/images/DrinkAndDessert/coke.webp', category: 'Drink & Dessert' },
-  { id: 'd2', name: 'COKE ZERO', description: 'Soft Drink', price: 3.00, image: '/images/DrinkAndDessert/coke_zero.webp', category: 'Drink & Dessert' },
-  { id: 'd3', name: 'DIET COKE', description: 'Soft Drink', price: 3.00, image: '/images/DrinkAndDessert/diet_coke.webp', category: 'Drink & Dessert' },
-  { id: 'd4', name: 'SPRITE', description: 'Soft Drink', price: 3.00, image: '/images/DrinkAndDessert/sprite.webp', category: 'Drink & Dessert' },
+  { id: 'd1', name: 'COKE', description: 'Soft Drink', price: 3.50, image: '/images/DrinkAndDessert/coke.webp', category: 'Drink & Dessert' },
+  { id: 'd2', name: 'COKE ZERO', description: 'Soft Drink', price: 3.50, image: '/images/DrinkAndDessert/coke_zero.webp', category: 'Drink & Dessert' },
+  { id: 'd3', name: 'DIET COKE', description: 'Soft Drink', price: 3.50, image: '/images/DrinkAndDessert/diet_coke.webp', category: 'Drink & Dessert' },
+  { id: 'd4', name: 'SPRITE', description: 'Soft Drink', price: 3.50, image: '/images/DrinkAndDessert/sprite.webp', category: 'Drink & Dessert' },
   { id: 'd5', name: 'THAI ICE TEA', description: 'Tea', price: 5.00, image: '/images/DrinkAndDessert/thai_ice_tea.webp', category: 'Drink & Dessert', addOnGroups: drinkAddOnGroups },
   { id: 'd6', name: 'THAI ICE COFFEE', description: 'Tea', price: 5.00, image: '/images/DrinkAndDessert/thai_ice_coffee.webp', category: 'Drink & Dessert', addOnGroups: drinkAddOnGroups },
   { id: 'd7', name: 'STRAWBERRY RAMUNE', description: 'Flavored Ramune', price: 3.50, image: '/images/DrinkAndDessert/strawberry_ramune.webp', category: 'Drink & Dessert' },
